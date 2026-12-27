@@ -1,0 +1,8 @@
+{
+  "appId": "com.ali777.nooralfalak.awfaq",
+  "appName": "نور الفلك للاوفاق",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#090716"
+  }
+}
