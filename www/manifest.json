@@ -1,0 +1,20 @@
+{
+  "name": "نور الفلك للاوفاق",
+  "short_name": "نور الفلك للاوفاق",
+  "description": "نور الفلك للاوفاق (3×3 ← 9×9) — للنوراني ظافر العبدالله | تطوير علي 777",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090716",
+  "theme_color": "#090716",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
